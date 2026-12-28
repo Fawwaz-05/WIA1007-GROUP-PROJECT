@@ -16,24 +16,15 @@
      - Who would benefit from this analysis
 -->
 
-**Research question:** _\<Add your research question here\>_
+**Research question:** How reliable and time-efficient is Route T789 (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?
 
 ## 2. Project Objectives
-
-<!-- List 3–5 concrete objectives, e.g.:
-     1. Collect and clean a dataset related to <topic>.
-     2. Perform exploratory data analysis to answer key questions.
-     3. Build and evaluate machine learning models.
-     4. Communicate findings through a report, poster and presentation.
--->
 
 1. Preprocess and Profile Self-Collected Transit Data: Clean, structure, and document the Route T789 dataset (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) while strictly separating scheduled departures, live ETAs, and actual trips, and producing complete data-type and statistical summaries (Tables 1 and 2).
 2. Analyze Service Reliability and Commuter Trade-offs: Conduct exploratory data analysis (EDA) to compare weekday vs. Sunday scheduled intervals, identify anomalies in live ETA predictions (such as extreme outliers), and evaluate travel time and fare trade-offs across T789 + walk, 821 + walk, and Walk only options.
 3. Evaluate Baseline Machine Learning Models and Ethical Implications: Build and compare interpretable machine learning models using the preprocessed transit data, assess performance with appropriate metrics while documenting small-sample limitations, and address ethical considerations including data privacy, sampling bias, and transparency.
 
 ## 3. Project Theme
-
-<!-- State the theme assigned by your lecturer or chosen by the group. -->
 
 **Theme:** _\<Add your project theme here\>_
 
@@ -48,9 +39,6 @@
 | 5 | _\<Member 5 Name\>_ | _\<ID\>_ | _\<e.g. Report / Poster / Presentation\>_ | _\<email\>_ |
 
 ## 5. Shared Links
-
-<!-- Replace with your group's real links. Make sure shared files are accessible
-     to the lecturer/marker (e.g. "Anyone with the link – Viewer"). -->
 
 - **Google Drive (shared folder):** _\<paste Google Drive link\>_
 - **Google Colab (shared notebooks):** _\<paste Google Colab link\>_

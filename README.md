@@ -27,9 +27,9 @@
      4. Communicate findings through a report, poster and presentation.
 -->
 
-1. _\<Objective 1\>_
-2. _\<Objective 2\>_
-3. _\<Objective 3\>_
+1. Preprocess and Profile Self-Collected Transit Data: Clean, structure, and document the Route T789 dataset (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) while strictly separating scheduled departures, live ETAs, and actual trips, and producing complete data-type and statistical summaries (Tables 1 and 2).
+2. Analyze Service Reliability and Commuter Trade-offs: Conduct exploratory data analysis (EDA) to compare weekday vs. Sunday scheduled intervals, identify anomalies in live ETA predictions (such as extreme outliers), and evaluate travel time and fare trade-offs across T789 + walk, 821 + walk, and Walk only options.
+3. Evaluate Baseline Machine Learning Models and Ethical Implications: Build and compare interpretable machine learning models using the preprocessed transit data, assess performance with appropriate metrics while documenting small-sample limitations, and address ethical considerations including data privacy, sampling bias, and transparency.
 
 ## 3. Project Theme
 

@@ -8,13 +8,12 @@
 
 ## 1. Project Overview
 
-<!-- Describe your project here: What problem are you solving? Why is it interesting or important?
-     Example structure:
-     - The problem / research question
-     - The dataset you plan to use
-     - What your model will predict or discover
-     - Who would benefit from this analysis
--->
+## Project Description
+
+- **The problem / research question:** Commuters traveling from `KL1414 Centrio Pantai Hillpark` to `Stesen LRT Universiti` rely on transit app schedules and live ETA trackers that do not always reflect real-world waiting times or anomalies. This project investigates: *How reliable and time-efficient is Route T789 compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?*
+- **The dataset we plan to use:** A self-collected multi-sheet Excel dataset (`T789_WIA1007_Main_Dataset.xlsx`) containing 6 days of early-morning observations (2026-10-29 to 2026-11-04). It separates scheduled departures, live ETA estimates, journey option comparisons (`T789 + walk`, `821 + walk`, and `Walk only`), daily summaries, and a confirmed actual trip record, along with a strict data dictionary.
+- **What our model will predict or discover:** The exploratory analysis compares weekday vs. Sunday scheduled intervals (15 min vs. 20 min), highlights extreme live ETA outliers (such as a 157-minute estimate), and evaluates time and fare trade-offs across commuting options. The machine learning models test baseline regression/prediction of `Live ETA (min)` using `Stops away` and observation metadata while transparently documenting small-sample limitations.
+- **Who would benefit from this analysis:** Daily commuters and university students traveling along the Pantai Hillpark–LRT Universiti corridor who want realistic expectations of travel time and reliability, as well as local transit planners and data science students examining the gap between scheduled timetables, app-estimated ETAs, and actual bus operations.
 
 **Research question:** How reliable and time-efficient is Route T789 (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?
 

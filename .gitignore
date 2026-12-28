@@ -1,0 +1,97 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+env/
+ENV/
+.venv/
+
+# ===== Jupyter Notebook / Google Colab =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+*.html
+.colab/
+
+# ===== Data (large files must stay out of Git) =====
+# Raw and processed datasets can be very large; keep them on Google Drive.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.tsv
+*.dat
+*.db
+*.sqlite
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.xls
+*.xlsx
+*.zip
+*.tar.gz
+*.7z
+
+# ===== Model checkpoints / serialized models =====
+outputs/models/*
+!outputs/models/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.sav
+*.pt
+*.pth
+*.hdf5
+*.onnx
+*.bin
+
+# ===== Generated outputs (keep figures/tables in Drive or export intentionally) =====
+outputs/metrics/*
+!outputs/metrics/.gitkeep
+outputs/figures/*.png.tmp
+outputs/tables/*.tex# ===== Secrets & credentials =====
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+secrets.json
+client_secret*.json
+
+# ===== OS temporary files =====
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+
+# ===== IDE / editor =====
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.spyderproject
+.spyproject
+
+# ===== Logs =====
+*.log
+logs/
+nohup.out
+
+# ===== Testing / coverage (if used later) =====
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/

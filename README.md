@@ -3,7 +3,6 @@
 **Course:** WIA1007 – Introduction to Data Science
 **Project deadline:** 4 January 2027, 11:59 PM
 
-> ⚠️ This repository is a **template**. Update all placeholders below with your group's actual project information before submitting.
 
 ---
 

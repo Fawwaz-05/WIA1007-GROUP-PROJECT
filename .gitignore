@@ -30,6 +30,9 @@ data/raw/*
 data/processed/*
 !data/processed/.gitkeep
 *.csv
+!data/processed/t789_calculated_intervals.csv
+!data/processed/t789_cluster_labels.csv
+!data/processed/t789_live_eta_pairs.csv
 *.tsv
 *.dat
 *.db

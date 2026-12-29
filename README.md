@@ -9,34 +9,46 @@
 
 ## 1. Project Overview
 
-<!-- Describe your project here: What problem are you solving? Why is it interesting or important?
-     Example structure:
-     - The problem / research question
-     - The dataset you plan to use
-     - What your model will predict or discover
-     - Who would benefit from this analysis
--->
+This project analyses the **headway (waiting interval) reliability of the Rapid
+KL T789 bus route at stop KL1414 – Centrio @ Pantai Hillpark**. Commuters on
+this local route experience unpredictable waiting times between buses; long or
+irregular gaps make trip planning difficult.
 
-**Research question:** _\<Add your research question here\>_
+- **Problem:** Are bus arrival intervals on route T789 at KL1414 consistent,
+  and can unusually long gaps be predicted from time-of-day and day-of-week?
+- **Dataset:** Arrival-time observations collected by the group at KL1414
+  (manually and/or from historical bus data — see `data/data_dictionary.md`).
+  This is a **unique, locally collected dataset**, not a downloadable Kaggle
+  dataset.
+- **Models:** Machine learning models (classification and/or regression) to
+  predict or flag unusual waiting gaps.
+- **Beneficiaries:** Commuters deciding when to wait at KL1414, and evidence
+  for service-scheduling recommendations.
+
+**Research question:** _How do bus arrival intervals on Rapid KL T789 at
+KL1414 vary by time of day and day of week, and can unusually long gaps be
+predicted from these features?_
+
+> Note: research questions will be refined using the **SMART framework**
+> (Specific, Measurable, Achievable, Relevant, Time-bound) in notebook 03.
 
 ## 2. Project Objectives
 
-<!-- List 3–5 concrete objectives, e.g.:
-     1. Collect and clean a dataset related to <topic>.
-     2. Perform exploratory data analysis to answer key questions.
-     3. Build and evaluate machine learning models.
-     4. Communicate findings through a report, poster and presentation.
--->
-
-1. _\<Objective 1\>_
-2. _\<Objective 2\>_
-3. _\<Objective 3\>_
+1. Collect a sufficient, reliable sample of arrival intervals for Rapid KL
+   T789 at KL1414 over the observation period.
+2. Clean the data and engineer features such as `Hour_of_Day`, `Time_Period`
+   and `Is_Weekend`.
+3. Perform exploratory data analysis to answer SMART research questions about
+   interval consistency and unusually long gaps.
+4. Train, optimise and **compare multiple machine learning models** that
+   predict unusual gaps (classification) and/or the interval itself
+   (regression).
+5. Communicate findings, limitations and ethical considerations through the
+   report, poster and presentation.
 
 ## 3. Project Theme
 
-<!-- State the theme assigned by your lecturer or chosen by the group. -->
-
-**Theme:** _\<Add your project theme here\>_
+**Theme 5: Data Science in Transportation & Logistics**
 
 ## 4. Group Members
 
@@ -161,11 +173,15 @@ Throughout the workflow, ethical considerations are documented in
 
 - **Language:** Python 3.9+
 - **Core libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- **Models (Weeks 10–12 syllabus):** Logistic Regression, Decision Tree
+  (with pruning), Random Forest, K-Nearest Neighbours, MLP neural network,
+  Linear Regression (MSE evaluation), and optional K-Means clustering
 - **Notebooks:** Jupyter Notebook / Google Colab
 - **Version control:** Git & GitHub (GitHub Desktop recommended – see
   [`CONTRIBUTING.md`](CONTRIBUTING.md))
 - **Collaboration & storage:** Google Drive, Google Colab
-- _Add any extra tools your group uses (e.g. XGBoost, Plotly, Streamlit):_
+- **Data collection:** manual observation logs at stop KL1414 (and/or
+  historical bus data if downloadable)
 
 ## 10. Repository Structure
 
@@ -198,12 +214,18 @@ wia1007-group-project/
 
 ## 11. Expected Deliverables
 
-| Deliverable | Description | Due |
-|-------------|-------------|-----|
-| Final report | 8-page written report (in `docs/report/`) | 4 Jan 2027, 11:59 PM |
-| Poster | 1-page project poster (in `docs/poster/`) | 4 Jan 2027, 11:59 PM |
-| Presentation | 5-minute recorded presentation (in `docs/presentation/`) | 4 Jan 2027, 11:59 PM |
-| Analysis notebooks | Completed notebooks 01–06 reproducing your results | 4 Jan 2027, 11:59 PM |
+All deliverables are submitted via a **Google Drive link with view access
+enabled** (see §5 above).
+
+| Deliverable | Description | Details |
+|-------------|-------------|---------|
+| Final report | Word document, **max 8 pages**, 8 sections: (1) Introduction, (2) Background of the Problem, (3) Data Preprocessing with **Table 1 & Table 2**, (4) EDA (Asking Questions), (5) ML Models, Algorithms, Tools & Technologies, (6) Results & Model Evaluation, (7) Ethical Considerations, (8) Conclusion | `docs/report/` |
+| Colab notebook link | Python code (pandas, NumPy, visualisations, scikit-learn models) | Google Colab |
+| Poster | One page: The Problem, The Dataset, The Insights (Asking Questions), ML Models & Methods, Results & Conclusion, Ethical Considerations | `docs/poster/` |
+| Presentation | **5-minute recorded presentation** (Weeks 13–14); every member presents ~1 minute | `docs/presentation/` |
+| Analysis notebooks | Completed notebooks 01–06 reproducing your results | `notebooks/` |
+
+**Due: 4 January 2027, 11:59 PM**
 
 ## 12. Contribution Guidelines
 

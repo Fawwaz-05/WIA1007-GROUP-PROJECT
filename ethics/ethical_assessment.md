@@ -4,8 +4,9 @@
 > Be specific to **your** dataset and model; generic statements earn little
 > credit in the report.
 
-**Project:** Bus Headway Reliability Analysis — Rapid KL T789 at KL1414,
-Centrio @ Pantai Hillpark (Theme 5: Transportation & Logistics)
+**Project:** Route T789 (KL1414 Centrio Pantai Hillpark → Stesen LRT
+Universiti) reliability and live-ETA study — Theme 5: Transportation &
+Logistics
 **Course:** WIA1007 – Introduction to Data Science
 **Date of assessment:** _\<YYYY-MM-DD\>_
 **Completed by:** _\<names of members\>_
@@ -45,13 +46,14 @@ Centrio @ Pantai Hillpark (Theme 5: Transportation & Logistics)
 ## 3. Data Bias
 
 - **Where could bias enter the data?**
-  - **Coverage bias:** if data is only collected during certain hours or on
-    weekdays, the model misrepresents reliability for **night-shift or weekend
-    commuters**.
-  - **Observation bias:** manual timing by students may have recording delays
-    or missed buses.
-  - **Small sample:** a limited number of days may not capture rare events
-    (breakdowns, weather disruptions).
+  - **Coverage bias:** data covers only 6 early-morning days
+    (2026-10-29 to 2026-11-04); the model misrepresents reliability for
+    **night-shift commuters** and ignores evening service, weather events and
+    breakdowns.
+  - **Observation bias:** manual timing/ETA readings by students may have
+    recording delays or missed buses.
+  - **Small sample:** rare events are almost certainly not captured, and the
+    model may overfit day-specific patterns.
 - **Who is under-represented in the data?**
   _\<e.g. early-morning/late-evening arrivals, weekends, rainy days — list what
   your collection schedule actually covers\>_

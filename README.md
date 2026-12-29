@@ -41,8 +41,8 @@
 
 ## 5. Shared Links
 
-- **Google Drive (shared folder):** _\<paste Google Drive link\>_
-- **Google Colab (shared notebooks):** _\<paste Google Colab link\>_
+- **Google Drive (shared folder):** https://drive.google.com/drive/folders/1ceLE8ZZEaNh6R6Oo2bFaewXSIYqDHpjh
+- **Google Colab (analysis notebook):** https://colab.research.google.com/drive/1skm9RAvM_1Zrtr66yGWLGoYnqYG0m4Nr?usp=sharing
 
 > Note: Large datasets should **not** be committed to GitHub. Keep them in the
 > shared Google Drive folder and document them in

@@ -3,48 +3,28 @@
 **Course:** WIA1007 – Introduction to Data Science
 **Project deadline:** 4 January 2027, 11:59 PM
 
-> ⚠️ This repository is a **template**. Update all placeholders below with your group's actual project information before submitting.
 
 ---
 
 ## 1. Project Overview
 
-This project analyses the **headway (waiting interval) reliability of the Rapid
-KL T789 bus route at stop KL1414 – Centrio @ Pantai Hillpark**. Commuters on
-this local route experience unpredictable waiting times between buses; long or
-irregular gaps make trip planning difficult.
+## Project Description
 
-- **Problem:** Are bus arrival intervals on route T789 at KL1414 consistent,
-  and can unusually long gaps be predicted from time-of-day and day-of-week?
-- **Dataset:** Arrival-time observations collected by the group at KL1414
-  (manually and/or from historical bus data — see `data/data_dictionary.md`).
-  This is a **unique, locally collected dataset**, not a downloadable Kaggle
-  dataset.
-- **Models:** Machine learning models (classification and/or regression) to
-  predict or flag unusual waiting gaps.
-- **Beneficiaries:** Commuters deciding when to wait at KL1414, and evidence
-  for service-scheduling recommendations.
+- **The problem / research question:** Commuters traveling from `KL1414 Centrio Pantai Hillpark` to `Stesen LRT Universiti` rely on transit app schedules and live ETA trackers that do not always reflect real-world waiting times or anomalies. This project investigates: *How reliable and time-efficient is Route T789 compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?*
+- **The dataset we plan to use:** A self-collected multi-sheet Excel dataset (`T789_WIA1007_Main_Dataset.xlsx`) containing 6 days of early-morning observations (2026-10-29 to 2026-11-04). It separates scheduled departures, live ETA estimates, journey option comparisons (`T789 + walk`, `821 + walk`, and `Walk only`), daily summaries, and a confirmed actual trip record, along with a strict data dictionary.
+- **What our model will predict or discover:** The exploratory analysis compares weekday vs. Sunday scheduled intervals (15 min vs. 20 min), highlights extreme live ETA outliers (such as a 157-minute estimate), and evaluates time and fare trade-offs across commuting options. The machine learning models test baseline regression/prediction of `Live ETA (min)` using `Stops away` and observation metadata while transparently documenting small-sample limitations.
+- **Who would benefit from this analysis:** Daily commuters and university students traveling along the Pantai Hillpark–LRT Universiti corridor who want realistic expectations of travel time and reliability, as well as local transit planners and data science students examining the gap between scheduled timetables, app-estimated ETAs, and actual bus operations.
 
-**Research question:** _How do bus arrival intervals on Rapid KL T789 at
-KL1414 vary by time of day and day of week, and can unusually long gaps be
-predicted from these features?_
+**Research question:** How reliable and time-efficient is Route T789 (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?
 
 > Note: research questions will be refined using the **SMART framework**
 > (Specific, Measurable, Achievable, Relevant, Time-bound) in notebook 03.
 
 ## 2. Project Objectives
 
-1. Collect a sufficient, reliable sample of arrival intervals for Rapid KL
-   T789 at KL1414 over the observation period.
-2. Clean the data and engineer features such as `Hour_of_Day`, `Time_Period`
-   and `Is_Weekend`.
-3. Perform exploratory data analysis to answer SMART research questions about
-   interval consistency and unusually long gaps.
-4. Train, optimise and **compare multiple machine learning models** that
-   predict unusual gaps (classification) and/or the interval itself
-   (regression).
-5. Communicate findings, limitations and ethical considerations through the
-   report, poster and presentation.
+1. Preprocess and Profile Self-Collected Transit Data: Clean, structure, and document the Route T789 dataset (KL1414 Centrio Pantai Hillpark to Stesen LRT Universiti) while strictly separating scheduled departures, live ETAs, and actual trips, and producing complete data-type and statistical summaries (Tables 1 and 2).
+2. Analyze Service Reliability and Commuter Trade-offs: Conduct exploratory data analysis (EDA) to compare weekday vs. Sunday scheduled intervals, identify anomalies in live ETA predictions (such as extreme outliers), and evaluate travel time and fare trade-offs across T789 + walk, 821 + walk, and Walk only options.
+3. Evaluate Baseline Machine Learning Models and Ethical Implications: Build and compare interpretable machine learning models using the preprocessed transit data, assess performance with appropriate metrics while documenting small-sample limitations, and address ethical considerations including data privacy, sampling bias, and transparency.
 
 ## 3. Project Theme
 
@@ -61,9 +41,6 @@ predicted from these features?_
 | 5 | _\<Member 5 Name\>_ | _\<ID\>_ | _\<e.g. Report / Poster / Presentation\>_ | _\<email\>_ |
 
 ## 5. Shared Links
-
-<!-- Replace with your group's real links. Make sure shared files are accessible
-     to the lecturer/marker (e.g. "Anyone with the link – Viewer"). -->
 
 - **Google Drive (shared folder):** _\<paste Google Drive link\>_
 - **Google Colab (shared notebooks):** _\<paste Google Colab link\>_

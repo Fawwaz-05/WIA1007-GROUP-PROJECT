@@ -32,13 +32,12 @@
 
 ## 4. Group Members
 
-| No. | Name | Student ID | Role | Email |
-|-----|------|------------|------|-------|
-| 1 | Osamah Rashad Abdullah | 25121524 | _\<role\>_ | _\<email\>_ |
-| 2 | Fahri Affandi | 26065699 | Scheduled-interval analysis & clustering notebook | _\<email\>_ |
-| 3 | Muhammad Fakhri Khoiruddin | 26070563 | _\<role\>_ | _\<email\>_ |
-| 4 | Fawwaz Bin Ikhwan Murni | 25001257 | Repo setup, live-ETA analysis, report merge | _\<email\>_ |
-| 5 | _\<Member 5 Name\>_ | _\<ID\>_ | _\<role\>_ | _\<email\>_ |
+| No. | Name | Student ID |
+|-----|------|------------|
+| 1 | Osamah Rashad Abdullah | 25121524 |
+| 2 | Fahri Affandi | 26065699 |
+| 3 | Muhammad Fakhri Khoiruddin | 26070563 |
+| 4 | Fawwaz Bin Ikhwan Murni | 25001257 |
 
 ## 5. Shared Links
 
@@ -126,16 +125,14 @@ Throughout the workflow, ethical considerations are documented in
 
    (or use **JupyterLab**: `jupyter lab`)
 
-2. Run the notebooks **in numerical order**:
+2. Run the analysis notebook:
 
-   | Order | Notebook | Purpose |
-   |-------|----------|---------|
-   | 1 | `01_data_collection_and_overview.ipynb` | Load raw data and give an initial overview |
-   | 2 | `02_data_preprocessing.ipynb` | Clean, transform and prepare the data |
-   | 3 | `03_eda_asking_questions.ipynb` | Explore the data and answer questions with charts |
-   | 4 | `04_model_selection_training.ipynb` | Choose and train candidate models |
-   | 5 | `05_model_evaluation_and_tuning.ipynb` | Evaluate, tune and compare models |
-   | 6 | `06_final_conclusions.ipynb` | Summarise findings and recommendations |
+   | Notebook | Purpose |
+   |----------|---------|
+   | `WIA1007_T789_Weekday_Interval_Analysis.ipynb` | Loads the T789 timetable data, computes within-day intervals, descriptive statistics, and runs the clustering analysis (K-Means, Agglomerative, DBSCAN) |
+
+   The notebook expects the dataset as `T789_WIA1007_Weekday_Analysis.xlsx`
+   (upload it when prompted in Colab, or rename `data/raw/T789_WIA1007_Main_Dataset.xlsx`).
 
 3. Notebooks share reusable code from `src/preprocessing.py` and
    `src/visualization.py`. To import them in Colab, add:
@@ -169,18 +166,15 @@ wia1007-group-project/
 ├── requirements.txt           # Python dependencies
 ├── CONTRIBUTING.md            # Team workflow & GitHub guidelines
 ├── data/
-│   ├── raw/                   # Original, unmodified data (NOT committed if large)
-│   ├── processed/             # Cleaned data produced by notebook 02
+│   ├── raw/                   # Original, unmodified data (large files stay on Drive)
+│   │   └── T789_WIA1007_Main_Dataset.xlsx
+│   ├── processed/             # Cleaned data produced by the notebook
 │   └── data_dictionary.md     # Variable descriptions, data sources, Table 1 & 2
-├── notebooks/                 # Numbered analysis notebooks (01–06)
+├── notebooks/
+│   └── WIA1007_T789_Weekday_Interval_Analysis.ipynb   # Main analysis notebook
 ├── src/
 │   ├── preprocessing.py       # Reusable data-cleaning functions
 │   └── visualization.py       # Reusable plotting functions
-├── outputs/
-│   ├── tables/                # Exported result tables
-│   ├── figures/               # Charts and plots used in the report
-│   ├── metrics/               # Model evaluation metrics
-│   └── models/                # Trained/saved model checkpoints
 ├── docs/
 │   ├── report/                # 8-page final report
 │   ├── poster/                # 1-page poster

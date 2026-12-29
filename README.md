@@ -11,7 +11,7 @@
 ## Project Description
 
 - **The problem / research question:** Commuters traveling from `KL1414 Centrio Pantai Hillpark` to `Stesen LRT Universiti` rely on transit app schedules and live ETA trackers that do not always reflect real-world waiting times or anomalies. This project investigates: *How reliable and time-efficient is Route T789 compared to alternative commuting options, and to what extent can live ETA predictions be modeled using the collected observation data?*
-- **The dataset we plan to use:** A self-collected multi-sheet Excel dataset (`T789_WIA1007_Main_Dataset.xlsx`) containing 6 days of early-morning observations (2026-10-29 to 2026-11-04). It separates scheduled departures, live ETA estimates, journey option comparisons (`T789 + walk`, `821 + walk`, and `Walk only`), daily summaries, and a confirmed actual trip record, along with a strict data dictionary.
+- **The dataset we use:** A self-collected Excel dataset (`T789_WIA1007_Main_Dataset.xlsx`, committed in `data/raw/`) covering the timetable-screenshot observation period 29 October – 25 December 2026 (10 observation days, 66 scheduled-departure records → 56 within-day intervals; 47 ordinary-weekday intervals). The full multi-sheet workbook (scheduled departures, live ETA estimates, journey option comparisons `T789 + walk` / `821 + walk` / `Walk only`, daily summaries, one confirmed actual trip, and a data-dictionary sheet) is on Google Drive; the committed copy holds the scheduling analysis.
 - **What our model will predict or discover:** The exploratory analysis compares weekday vs. Sunday scheduled intervals (15 min vs. 20 min), highlights extreme live ETA outliers (such as a 157-minute estimate), and evaluates time and fare trade-offs across commuting options. The machine learning models test baseline regression/prediction of `Live ETA (min)` using `Stops away` and observation metadata while transparently documenting small-sample limitations.
 - **Who would benefit from this analysis:** Daily commuters and university students traveling along the Pantai Hillpark–LRT Universiti corridor who want realistic expectations of travel time and reliability, as well as local transit planners and data science students examining the gap between scheduled timetables, app-estimated ETAs, and actual bus operations.
 
@@ -34,11 +34,11 @@
 
 | No. | Name | Student ID | Role | Email |
 |-----|------|------------|------|-------|
-| 1 | _\<Member 1 Name\>_ | _\<ID\>_ | _\<e.g. Project Lead / Data Collection\>_ | _\<email\>_ |
-| 2 | _\<Member 2 Name\>_ | _\<ID\>_ | _\<e.g. Preprocessing\>_ | _\<email\>_ |
-| 3 | _\<Member 3 Name\>_ | _\<ID\>_ | _\<e.g. EDA & Visualization\>_ | _\<email\>_ |
-| 4 | _\<Member 4 Name\>_ | _\<ID\>_ | _\<e.g. Model Building\>_ | _\<email\>_ |
-| 5 | _\<Member 5 Name\>_ | _\<ID\>_ | _\<e.g. Report / Poster / Presentation\>_ | _\<email\>_ |
+| 1 | Osamah Rashad Abdullah | 25121524 | _\<role\>_ | _\<email\>_ |
+| 2 | Fahri Affandi | 26065699 | Scheduled-interval analysis & clustering notebook | _\<email\>_ |
+| 3 | Muhammad Fakhri Khoiruddin | 26070563 | _\<role\>_ | _\<email\>_ |
+| 4 | Fawwaz Bin Ikhwan Murni | 25001257 | Repo setup, live-ETA analysis, report merge | _\<email\>_ |
+| 5 | _\<Member 5 Name\>_ | _\<ID\>_ | _\<role\>_ | _\<email\>_ |
 
 ## 5. Shared Links
 

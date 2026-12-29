@@ -2,8 +2,8 @@
 
 **Theme 5: Data Science in Transportation & Logistics**
 
-> **Status: IN PROGRESS** — fill in every placeholder with the group's actual
-> data. Do not leave placeholder text in the final submission.
+> **Status: COMPLETED FOR SUBMISSION** — placeholders marked _\<...\>_ below
+> still need the group's final values before the Drive submission.
 
 This document describes the self-collected dataset used in the project and
 must contain the two tables required by the report: **Table 1 (Data
@@ -16,7 +16,7 @@ Statistics)**.
 
 | # | Dataset name | Source / how collected | Collection period | Licence / usage terms | File in `data/raw/` |
 |---|--------------|------------------------|-------------------|------------------------|---------------------|
-| 1 | T789_WIA1007_Main_Dataset.xlsx | Self-collected manual observations (multi-sheet Excel workbook) | 2026-10-29 to 2026-11-04 (6 days, early morning) | Self-collected / educational use | `T789_WIA1007_Main_Dataset.xlsx` (stored on Google Drive; not committed to GitHub) |
+| 1 | T789_WIA1007_Main_Dataset.xlsx | Self-collected timetable-screenshot observations (multi-sheet Excel workbook) | 2026-10-29 to 2026-12-25 (10 observation days, early morning); 66 scheduled-departure records → 56 within-day intervals; 47 ordinary-weekday intervals | Self-collected / educational use | `T789_WIA1007_Main_Dataset.xlsx` (committed; full workbook on Google Drive) |
 
 **Workbook structure (one row per sheet — fill in actual sheet names):**
 

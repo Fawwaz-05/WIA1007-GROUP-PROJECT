@@ -22,8 +22,11 @@ ENV/
 
 # ===== Data (large files must stay out of Git) =====
 # Raw and processed datasets can be very large; keep them on Google Drive.
+# Exception: the small (13 KB) final project dataset is committed deliberately
+# so markers can reproduce the analysis.
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/T789_WIA1007_Main_Dataset.xlsx
 data/processed/*
 !data/processed/.gitkeep
 *.csv
@@ -36,7 +39,9 @@ data/processed/*
 *.h5
 *.hdf5
 *.xls
+!data/raw/T789_WIA1007_Main_Dataset.xlsx
 *.xlsx
+!data/raw/T789_WIA1007_Main_Dataset.xlsx
 *.zip
 *.tar.gz
 *.7z

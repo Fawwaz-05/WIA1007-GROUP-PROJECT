@@ -38,10 +38,12 @@
 | 2 | Fahri Affandi | 26065699 |
 | 3 | Muhammad Fakhri Khoiruddin | 26070563 |
 | 4 | Fawwaz Bin Ikhwan Murni | 25001257 |
+| 5 | Daniel Emtiaz bin Mohd Hafizuddin | 26073388 |
 
 ## 5. Shared Links
 
 - **Google Drive (shared folder):** https://drive.google.com/drive/folders/1ceLE8ZZEaNh6R6Oo2bFaewXSIYqDHpjh
+- **Google Drive (presentation videos):** https://drive.google.com/drive/folders/1u56biwHo1VpccwqpFKjiRiFqmx0I0nbG
 - **Google Colab (analysis notebook):** https://colab.research.google.com/drive/1skm9RAvM_1Zrtr66yGWLGoYnqYG0m4Nr?usp=sharing
 
 > Note: Large datasets should **not** be committed to GitHub. Keep them in the
@@ -175,10 +177,11 @@ wia1007-group-project/
 ├── src/
 │   ├── preprocessing.py       # Reusable data-cleaning functions
 │   └── visualization.py       # Reusable plotting functions
+├── ai_prompts/                # AI prompt templates used by the team
 ├── docs/
-│   ├── report/                # 8-page final report
+│   ├── report/                # Final report (PDF & DOCX)
 │   ├── poster/                # 1-page poster
-│   └── presentation/          # 5-minute recorded presentation script/slides
+│   └── presentation/          # Recorded presentation videos (individual + combined) & ML slides
 └── ethics/
     └── ethical_assessment.md  # Privacy, bias, fairness, responsible AI
 ```
